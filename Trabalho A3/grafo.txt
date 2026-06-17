@@ -1,0 +1,13 @@
+JoanaTimoteo;AmaroCavalcante;2.9
+JoanaTimoteo;AnaReinaldo;5.7
+AmaroCavalcante;AnaReinaldo;5.7
+AnaReinaldo;JoaoGama;13.6
+FranciscoPauloDeOliveira;JoaoGama;14.7
+JoaoGama;PorfirioGabrielDosAnjos;7.6
+HiginoRoberto;PorfirioGabrielDosAnjos;1.5
+HiginoRoberto;AntonioMartins;10.4
+PorfirioGabrielDosAnjos;AntonioMartins;7.9
+AntonioMartins;JoseVicente;12.9
+JoaoGama;PedroFernandes;11.4
+FranciscoPauloDeOliveira;PedroFernandes;3.6
+PedroFernandes;HerculanoDeMelo;14.5
